@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <link rel="stylesheet" href="istclass.css">
+</head>
+<body>
+<center><form>
+        <fieldset>
+            <legend>User Personal Information</legend>
+
+            <p>
+                <label for="fullname">Enter your full name:</label>
+                <input type="text" id="fullname" name="fullname">
+            </p>
+
+            <p>
+                <label for="email">Enter your email:</label>
+                <input type="email" id="email" name="email">
+            </p>
+
+            <p>
+                <label for="password">Enter your password:</label>
+                <input type="password" id="password" name="password">
+            </p>
+
+            <p>
+                <label for="confirm_password">Confirm your password:</label>
+                <input type="password" id="confirm_password" name="confirm_password">
+            </p>
+<p>
+    <label for="subject_select">choose your subject:</label>
+    <select id="subject_select" name="subject_select">
+        <option value="">Choose an option</option>
+        <option value="math">Math</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+    </select>
+</p>
+            <p>
+                <label for="gender_select">Choose an option / Enter your gender:</label>
+                <select id="gender_select" name="gender_select">
+                    <option value="">Choose an option</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="others">Others</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="radio" id="male" name="gender_radio" value="male">
+                <label for="male">Male</label>
+                
+                <input type="radio" id="female" name="gender_radio" value="female">
+                <label for="female">Female</label>
+                
+                <input type="radio" id="others" name="gender_radio" value="others">
+                <label for="others">Others</label>
+            </p>
+        
+
+            <p>
+                <label for="dob">Enter your Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+            </p>
+
+            <P>
+                <label for="time">enter your preferred time:</label>
+            <input type="time" id="time" name="time">
+            </P>
+
+            <p>
+                <label for="address">Enter your Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="30"></textarea>
+            </p>
+
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+        </fieldset>
+    </form>
+</center>
+    
+</body>
+</html>
